@@ -155,4 +155,23 @@ Through this project, users can learn:
 - Working with CSV files.
 - Handling exceptions in Python.
 
-## 🔮
+## 🔮 Future Improvements
+
+- Add Excel and JSON file support.
+- Add interactive data visualization.
+- Export statistical reports into PDF.
+- Add automatic dataset validation.
+- Improve chart customization options.
+- Add options to save merged and split datasets.
+
+## 👩‍💻 Author
+
+**Project Name:** Data Analysis & Visualization Program
+
+**Language:** Python
+
+**Project Type:** Menu-Driven Data Analysis Application
+
+## 📜 License
+
+This project is created for educational and learning purposes.
